@@ -1,0 +1,23 @@
+.row {
+    display: flex;
+    flex-direction: row;
+}
+.col {
+    display: flex;
+    flex-direction: column;
+}
+header {
+    border: 5px solid purple;
+    border-radius: 40px;
+}
+h1 {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 40pt;
+    margin-bottom: 0px;
+    margin-top: 30px;
+}
+.slogan {
+    font-family: 'Inter', sans-serif;
+    font-size: 15pt;
+    margin-top: 5px;
+}
