@@ -12,7 +12,7 @@ header {
 }
 h1 {
     font-family: 'JetBrains Mono', monospace;
-    font-size: 40pt;
+    font-size: 48pt;
     margin-bottom: 0px;
     margin-top: 30px;
 }
@@ -24,4 +24,106 @@ h1 {
 
 body {
 	background-color: #F8F5FC;
+}
+
+.sviluppo {
+	font-family: 'JetBrains Mono', monospace;
+    font-size: 40pt;
+    margin-bottom: 0px;
+    margin-top: 30px;
+}
+
+.ts {
+	border-collapse: collapse;
+	border: 4px solid black;
+}
+
+.ts tr {
+	border: 3px solid #8C78F9;
+}
+
+.ts td {
+	border: 3px solid #8C78F9;
+	padding: 10px;
+	font-size: 18px;
+}
+
+.ts th {
+	border: 3px solid #8C78F9;
+	padding: 10px;
+	font-size: 25px;
+}
+
+.ts caption {
+	font-style: italic;
+	font-size: 20px;
+	font-weight: bold;
+}
+
+caption {
+	padding-bottom: 15px;
+}
+
+.to {
+	display: flex;
+	flex-direction: row;
+	width: 100%;
+	gap: 20px;
+}
+
+.tabella {
+	width: 45%;
+}
+
+.ordine {
+	width: 55%;
+}
+
+.gruppo {
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	gap: 70px;
+}
+
+.gruppo2 {
+	display: flex;
+	flex-direction: row;
+	gap: 170px;
+	margin-left: 300px;
+}
+
+.gruppo3 {
+	display: flex;
+	flex-direction: row;
+	gap: 170px;
+	margin-left: 300px;
+}
+
+.giganti {
+	border: 3px solid purple;
+	border-radius: 30px;
+	height: 130px;
+	width: 350px;
+	overflow: auto;
+	padding: 10px;
+}
+
+.macche {
+	text-align: center;
+}
+
+.titoli {
+	font-weight: bold;
+	font-style: italic;
+	color: navy;
+}
+
+.hr {
+	border: 2px solid #D4AF37;
+}
+
+address a {
+	text-decoration: none;
+	color: purple;
 }
